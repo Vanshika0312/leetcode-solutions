@@ -36,8 +36,6 @@ Example 2:
 ## Solution
 
 - **Language**: C++
-- **Runtime**: 0 ms
-- **Memory**: 7.9 MB
 
 ---
 
