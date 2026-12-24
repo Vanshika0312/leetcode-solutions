@@ -9,7 +9,7 @@ public:
 
 //next minimum
             for(int i =n-1;i>=0;i--){
-                while(!st1.empty() && heights[i]>= heights[st1.top()]){
+                while(!st1.empty() && heights[i]<= heights[st1.top()]){
                     st1.pop();
                 }
                 if(!st1.empty()){
