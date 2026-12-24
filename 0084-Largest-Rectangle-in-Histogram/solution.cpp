@@ -8,7 +8,7 @@ public:
             stack<int>st2;
 
 //next minimum
-            for(int i =n-1;i<=0;i--){
+            for(int i =n-1;i>=0;i--){
                 while(!st1.empty() && heights[i]>= heights[st1.top()]){
                     st1.pop();
                 }
