@@ -85,7 +85,7 @@ kthLargest.add(9); // return 8
 
 - **Language**: C++
 - **Runtime**: 0 ms
-- **Memory**: 8.8 MB
+- **Memory**: 8.9 MB
 
 ---
 
