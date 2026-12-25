@@ -84,8 +84,6 @@ kthLargest.add(9); // return 8
 ## Solution
 
 - **Language**: C++
-- **Runtime**: 0 ms
-- **Memory**: 8.9 MB
 
 ---
 
